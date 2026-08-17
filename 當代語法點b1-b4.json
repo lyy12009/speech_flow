@@ -1,0 +1,2161 @@
+[
+  {
+    "book": "Book 1",
+    "lesson": "課次 1：歡迎你來台灣!",
+    "grammar_points": [
+      {
+        "item_id": "1A",
+        "grammar_name": "問句：您貴姓？",
+        "example_sentence": "請問您貴姓？我姓陳。"
+      },
+      {
+        "item_id": "1B",
+        "grammar_name": "問句：嗎",
+        "example_sentence": "你是學生嗎？"
+      },
+      {
+        "item_id": "2A",
+        "grammar_name": "肯定回答",
+        "example_sentence": "是的，我是台灣人。"
+      },
+      {
+        "item_id": "2B",
+        "grammar_name": "否定回答：不",
+        "example_sentence": "我不是美國人。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "程度修飾詞：很",
+        "example_sentence": "這本書很好。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "對比疑問詞：呢",
+        "example_sentence": "我是學生，你呢？"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 2：我的家人",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "所有格：的",
+        "example_sentence": "這是我的家人。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "修飾詞標記：的",
+        "example_sentence": "好喝的茶。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "所有格：有",
+        "example_sentence": "我有兩個哥哥。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "表示總括：都",
+        "example_sentence": "我們都是學生。"
+      },
+      {
+        "item_id": "5A",
+        "grammar_name": "量詞：個",
+        "example_sentence": "我有一個妹妹。"
+      },
+      {
+        "item_id": "5B",
+        "grammar_name": "量詞：張",
+        "example_sentence": "桌子上有一張照片。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 3：週末做什麼?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "時間詞的位置",
+        "example_sentence": "我週末常去看電影。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "連動結構：去+動作",
+        "example_sentence": "我喜歡去圖書館看書。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "主題句",
+        "example_sentence": "中文，我很喜歡學。"
+      },
+      {
+        "item_id": "4A",
+        "grammar_name": "副詞順序：也",
+        "example_sentence": "我也喜歡喝咖啡。"
+      },
+      {
+        "item_id": "4B",
+        "grammar_name": "副詞順序：都",
+        "example_sentence": "他們都去上課了。"
+      },
+      {
+        "item_id": "4C",
+        "grammar_name": "副詞順序：常",
+        "example_sentence": "我常跟朋友吃飯。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "建議語氣：吧",
+        "example_sentence": "我們週末一起去打球吧！"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 4：請問一共多少錢?",
+    "grammar_points": [
+      {
+        "item_id": "1A",
+        "grammar_name": "量詞：塊",
+        "example_sentence": "這支筆二十塊錢。"
+      },
+      {
+        "item_id": "1B",
+        "grammar_name": "量詞：杯",
+        "example_sentence": "我想買一杯咖啡。"
+      },
+      {
+        "item_id": "1C",
+        "grammar_name": "量詞：支/枝",
+        "example_sentence": "我買了兩支鋼筆。"
+      },
+      {
+        "item_id": "1D",
+        "grammar_name": "量詞：種",
+        "example_sentence": "這裡有許多種水果。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "介詞：幫",
+        "example_sentence": "請幫我買一份早餐。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "「的」字短語（中心語省略）",
+        "example_sentence": "這本書是我的，那本是妹妹的。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "太……了",
+        "example_sentence": "這件衣服太貴了！"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "能力：能",
+        "example_sentence": "我今天生病，不能去上課。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "疑問/概數：多",
+        "example_sentence": "這包蘋果多少錢？ / 他三十多歲了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 5：牛肉麵真好吃",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "有一點",
+        "example_sentence": "這碗牛肉麵有一點辣。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "狀態補語標記：得",
+        "example_sentence": "他說中文說得很流利。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "習得技能：會",
+        "example_sentence": "妹妹會說一點兒日文。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "目的地標記：到",
+        "example_sentence": "我們坐公車到台北車站。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 6：他們學校在山上",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "處所標記：在",
+        "example_sentence": "我住在台灣。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "存在句：有",
+        "example_sentence": "桌子上有一本書。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "動詞重疊（緩和語氣）",
+        "example_sentence": "請你聽聽看這首歌。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "否定：不是",
+        "example_sentence": "他不是我的同班同學。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "活動地點（在+地點+動詞）",
+        "example_sentence": "我們在圖書館看書。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 7：早上九點去KTV",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "事件的時間與地點",
+        "example_sentence": "我們早上九點在學校集合。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "從……到……",
+        "example_sentence": "從台北到高雄坐高鐵很快。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "進行貌：在",
+        "example_sentence": "他正在房間裡打電話。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "每",
+        "example_sentence": "我每天早起跑步。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "許可：可以",
+        "example_sentence": "請問我可以進來嗎？"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 8：坐火車去台南",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "伴隨介詞：跟",
+        "example_sentence": "我想跟朋友去台南玩。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "詢問方式：怎麼",
+        "example_sentence": "請問去博物館怎麼走？"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "隱含比較：比較",
+        "example_sentence": "今天天氣比較冷。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "又……又……",
+        "example_sentence": "這水果又甜又便宜。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "比較句：比",
+        "example_sentence": "哥哥比我高。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 9：放假去哪裡玩?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "時間點與時間段的區別",
+        "example_sentence": "我們九點開會，開了兩個小時。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "時間段",
+        "example_sentence": "他在台灣住了半年。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "……的時候",
+        "example_sentence": "我看書的時候喜歡聽音樂。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "有時候……有時候……",
+        "example_sentence": "週末我有時候去爬山，有時候在家休息。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "條件與結果：要是……就……",
+        "example_sentence": "要是明天下雨，我們就不去了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 10：台灣的水果很好吃",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "動詞重疊+看（嘗試）",
+        "example_sentence": "這道菜很好吃，你吃吃看。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "狀態動詞重疊（加強）",
+        "example_sentence": "這顆蘋果紅紅的，真好看。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "子句修飾名詞",
+        "example_sentence": "這是我昨天買的新衣服。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "情況變化：句尾「了」",
+        "example_sentence": "下雨了，我們快回房間吧。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "因果關係：因為……所以……",
+        "example_sentence": "因為今天生病，所以他沒去上課。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 11：我要租房子",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "來+動作（目的）",
+        "example_sentence": "他來台灣學中文。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "比預期快：就",
+        "example_sentence": "他早上六點就起床了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "存在主語：有",
+        "example_sentence": "門外有人找你。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "「會」的不同用法",
+        "example_sentence": "他會說英文，明天也一定會來。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "二次提及時省略名詞",
+        "example_sentence": "我有兩本字典，一本是中文的，一本是英文的。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 12：你在台灣學多久的中文?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "順序：先……再……",
+        "example_sentence": "我們先吃飯，再去逛街。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "焦點結構：是……的",
+        "example_sentence": "我是去年來台灣的。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 13：生日快樂",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "以後",
+        "example_sentence": "吃完飯以後，我想去散步。"
+      },
+      {
+        "item_id": "2A",
+        "grammar_name": "好+動詞",
+        "example_sentence": "這首歌很好聽。"
+      },
+      {
+        "item_id": "2B",
+        "grammar_name": "難+動詞",
+        "example_sentence": "這道題目很難懂。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "一……就……",
+        "example_sentence": "他一回到家就打開電視。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "疑問詞表全指/任指",
+        "example_sentence": "他什麼都喜歡吃。"
+      },
+      {
+        "item_id": "5A",
+        "grammar_name": "多+動詞（比計畫多）",
+        "example_sentence": "天氣冷，你多穿一點衣服。"
+      },
+      {
+        "item_id": "5B",
+        "grammar_name": "少+動詞（比計畫少）",
+        "example_sentence": "醫生勸他少喝酒。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "確認語氣：是不是",
+        "example_sentence": "你是不是明天要出國？"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "比較：跟……一樣",
+        "example_sentence": "我的手機跟你的手機一樣。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 14：天氣這麼冷!",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "動詞後的時量補語（帶「了」）",
+        "example_sentence": "他學了兩年中文。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "雙重「了」（持續到目前）",
+        "example_sentence": "他在這家公司工作了五年了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "快……了",
+        "example_sentence": "火車快要開了，我們快點走。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "遞進比較：更",
+        "example_sentence": "這件衣服比那件更好看。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "比較劣勢：沒有",
+        "example_sentence": "今天沒有昨天那麼冷。"
+      }
+    ]
+  },
+  {
+    "book": "Book 1",
+    "lesson": "課次 15：我很不舒服",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "疑問詞表虛指",
+        "example_sentence": "我肚子不太舒服，想吃點什麼。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "處置句：把",
+        "example_sentence": "請把這封信寄出去。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "V了……就……",
+        "example_sentence": "我做完作業就去睡覺。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "數量/程度：一點",
+        "example_sentence": "這道菜有一點鹹。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "動作比較：得補語",
+        "example_sentence": "他跑得比我快。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 1：請問, 到師大怎麼走?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "介詞與方向：從……往……",
+        "example_sentence": "從這裡往前走五分鐘就到了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "評估語氣：V起來",
+        "example_sentence": "這道菜看起來很好吃。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "持續狀態：著",
+        "example_sentence": "牆上掛著一張地圖。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "同時進行：一邊……一邊……",
+        "example_sentence": "他喜歡一邊跑步一邊聽音樂。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "距離介詞：離",
+        "example_sentence": "我家離學校很近。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 2：還是坐捷運吧!",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "強烈否定：一點也不……",
+        "example_sentence": "這道菜一點也不辣。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "建議選擇：還是……吧！",
+        "example_sentence": "外面下雨了，我們還是坐捷運吧！"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "副詞修飾：點（一點）",
+        "example_sentence": "請你說得稍微慢點。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "雙音節形容詞重疊",
+        "example_sentence": "大家乾乾淨淨地迎接新的一年。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "程度否定：不太",
+        "example_sentence": "今天天氣不太好。"
+      },
+      {
+        "item_id": "6A",
+        "grammar_name": "方位詞：部",
+        "example_sentence": "台灣北部有很多山。"
+      },
+      {
+        "item_id": "6B",
+        "grammar_name": "方位詞：邊",
+        "example_sentence": "河邊很多人在散步。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 3：你的中文進步了!",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "差不多",
+        "example_sentence": "這兩件衣服的價格差不多。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "經驗標記：過",
+        "example_sentence": "你去過日本旅遊嗎？"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "僅僅：才",
+        "example_sentence": "這件衣服才一百塊！"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "回想：想起來",
+        "example_sentence": "我想起來他的名字了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "比預期晚/慢：才",
+        "example_sentence": "他晚上十點才回家。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "嘗試性動作：雙音節動詞重疊（ABAB）",
+        "example_sentence": "我們週末去郊外討論討論。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 4：我打工, 我教法文",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "遞進：除了……還……",
+        "example_sentence": "他除了會說英文，還會說法文。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "依據：按照……",
+        "example_sentence": "我們應該按照規定辦理。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "介詞「跟」的多種用法",
+        "example_sentence": "我想跟你一起去買東西。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "介詞/動詞「給」的多種用法",
+        "example_sentence": "請給我打電話。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "對象：對……",
+        "example_sentence": "多運動對身體很好。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 5：吃喜酒",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "持續/仍然：還",
+        "example_sentence": "他還在圖書館看書。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "動作狀態：V著",
+        "example_sentence": "他笑著對大家說你好。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "連動句",
+        "example_sentence": "他去超市買水果回家吃。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "時間條件：等……就……",
+        "example_sentence": "等他到了，我們就開飯。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "伴隨變化：V著V著，就……了",
+        "example_sentence": "這本書我看著看著就睡著了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 6：我打算搬到學校附近",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "目的地標記：到",
+        "example_sentence": "我們已經搬到新家了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "間接賓語標記：給",
+        "example_sentence": "他送給我一份禮物。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "結果位置：V+在……",
+        "example_sentence": "把照片掛在牆上。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "移位處置：把……V到/在/給……",
+        "example_sentence": "請把這本書送到辦公室。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "遞進連接詞：而且",
+        "example_sentence": "這家餐廳很便宜，而且食物很好吃。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 7：垃圾車來了!",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "趨向補語：V1V2 / V1V2V3",
+        "example_sentence": "他從房間裡走出來了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "把字句與趨向補語：把 + N + V1V2V3",
+        "example_sentence": "請把這張畫兒掛在牆上。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "詰問/反問：嗎",
+        "example_sentence": "你真的不知道這件事嗎？"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "姿態動詞存在句",
+        "example_sentence": "桌子上擺著一盆花。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "目的：為了……",
+        "example_sentence": "為了考好考試，他每天努力複習。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 8：學功夫",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "感知結果：見",
+        "example_sentence": "我昨天在路上看見他了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "認知結果：懂",
+        "example_sentence": "這篇課文你聽懂了嗎？"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "成就結果：會",
+        "example_sentence": "經過一個月的練習，他學會了游泳。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "可能補語：-得- / -不-",
+        "example_sentence": "這麼多菜，你吃得完嗎？"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "能力補語：了",
+        "example_sentence": "事情太複雜，我一個人解決不了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "程度補語：Vs+得+補語",
+        "example_sentence": "他累得睡著了。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "動作持續：下去",
+        "example_sentence": "只要堅持下去，你一定會成功。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "動作完成：V+完",
+        "example_sentence": "作業我已經做完了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 9：那個城市好漂亮",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "準備就緒：好",
+        "example_sentence": "晚餐已經準備好了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "成功達成：到",
+        "example_sentence": "我今天終於買到了門票。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "比較：比起來",
+        "example_sentence": "跟台北比起來，這座城市安靜多了。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "相似：像……一樣",
+        "example_sentence": "他的中文說得像本地人一樣好。"
+      },
+      {
+        "item_id": "5A",
+        "grammar_name": "程度補語：極了",
+        "example_sentence": "這裡的風景美麗極了。"
+      },
+      {
+        "item_id": "5B",
+        "grammar_name": "程度補語：得不得了",
+        "example_sentence": "今天天氣熱得不得了。"
+      },
+      {
+        "item_id": "5C",
+        "grammar_name": "程度補語：得很",
+        "example_sentence": "這道菜好吃得很。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "負擔能力：起",
+        "example_sentence": "這款手機太貴了，我買不起。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 10：歡迎到我家來包餃子",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "辨認補語：出來",
+        "example_sentence": "我認不出來照片裡的人是誰。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "容納空間：下",
+        "example_sentence": "這間教室坐得下五十個人。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "把字句與動詞重疊：把 V(一)V",
+        "example_sentence": "請你把這段文字讀一讀。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "把字句與結果補語",
+        "example_sentence": "他把杯子打碎了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "把握時機：趁",
+        "example_sentence": "趁熱把湯喝了吧。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 11：台灣好玩的地方真多",
+    "grammar_points": [
+      {
+        "item_id": "1A",
+        "grammar_name": "指稱：其他",
+        "example_sentence": "除了這本書，其他書都是我的。"
+      },
+      {
+        "item_id": "1B",
+        "grammar_name": "指稱：別的",
+        "example_sentence": "你還要看別的東西嗎？"
+      },
+      {
+        "item_id": "1C",
+        "grammar_name": "指稱：另外的",
+        "example_sentence": "這間房滿了，我們去另外的房間。"
+      },
+      {
+        "item_id": "2A",
+        "grammar_name": "動量詞：下",
+        "example_sentence": "他敲了幾下門。"
+      },
+      {
+        "item_id": "2B",
+        "grammar_name": "動量詞：趟",
+        "example_sentence": "我明天得去一趟醫院。"
+      },
+      {
+        "item_id": "2C",
+        "grammar_name": "動量詞：遍",
+        "example_sentence": "這首歌請再唱一遍。"
+      },
+      {
+        "item_id": "2D",
+        "grammar_name": "動量詞：次",
+        "example_sentence": "我去過日本三次。"
+      },
+      {
+        "item_id": "3A",
+        "grammar_name": "順序：然後",
+        "example_sentence": "我們先洗手，然後吃飯。"
+      },
+      {
+        "item_id": "3B",
+        "grammar_name": "順序：後來",
+        "example_sentence": "他起初不習慣，後來慢慢適應了。"
+      },
+      {
+        "item_id": "3C",
+        "grammar_name": "順序：以後",
+        "example_sentence": "畢業以後，他打算去工作。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "時間條件：才",
+        "example_sentence": "等雨停了，我們才可以出門。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "被動句：被",
+        "example_sentence": "我的蛋糕被弟弟吃了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "動詞重疊：V了V",
+        "example_sentence": "他看了看手錶，發現時間不早了。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "接觸小品詞：上",
+        "example_sentence": "請把門關上。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 12：怎麼吃才健康?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "使役動詞：讓",
+        "example_sentence": "老師讓我們回答問題。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "對……有……",
+        "example_sentence": "閱讀對學習語言很有幫助。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "遞進：不但……而且……",
+        "example_sentence": "他不但會彈鋼琴，而且歌唱得很好。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "催促：快一點",
+        "example_sentence": "時間不早了，快一點走吧。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "觸及小品詞：起",
+        "example_sentence": "說起這件事，大家都記起來了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "條件：只要……就……",
+        "example_sentence": "只要努力，就一定能學好。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 13：我的手機掉了",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "弄丟了",
+        "example_sentence": "我不小心把錢包弄丟了。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "被動/處置：讓……給……",
+        "example_sentence": "手錶讓我給弄丟了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "脫離小品詞：走",
+        "example_sentence": "他不小心把我的傘拿走了。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "祈使/使役：叫",
+        "example_sentence": "媽媽叫我去買牛奶。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "阻止：別再……了",
+        "example_sentence": "別再為這件事生氣了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "保證語氣：會……的",
+        "example_sentence": "放心吧，我會照顧好自己的。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "途徑：透過",
+        "example_sentence": "我們透過網路了解世界新聞。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "緊接：才……就……",
+        "example_sentence": "他才剛到家，電話就響了。"
+      },
+      {
+        "item_id": "9",
+        "grammar_name": "頻率：每 + 時間詞",
+        "example_sentence": "他每個月都去一次看電影。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 14：我要開始工作了",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "遞進變化：越……越……",
+        "example_sentence": "中文越學越有趣。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "主題作為對比",
+        "example_sentence": "這件衣服便宜，那件品質好。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "經驗完成：V+過",
+        "example_sentence": "這部電影我看過兩次。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "唯一條件：只有……才……",
+        "example_sentence": "只有多練習，才能提高聽力。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "即將發生：就要……了",
+        "example_sentence": "飛機就要起飛了。"
+      },
+      {
+        "item_id": "6A",
+        "grammar_name": "話題引申：說到",
+        "example_sentence": "說到台灣美食，我就想念牛肉麵。"
+      },
+      {
+        "item_id": "6B",
+        "grammar_name": "話題引申：談到",
+        "example_sentence": "談到未來規劃，他想去國外留學。"
+      }
+    ]
+  },
+  {
+    "book": "Book 2",
+    "lesson": "課次 15：過春節",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "動詞後介詞：到",
+        "example_sentence": "我們昨天聊到很晚。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "方式：一+量詞+量詞",
+        "example_sentence": "學生們一個一個走進教室。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "狀態漸增：一+量詞+量詞",
+        "example_sentence": "天氣一天比一天冷。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "初始貌：起來",
+        "example_sentence": "天氣慢慢熱起來了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "四字成語/四字格",
+        "example_sentence": "過年時街上熱鬧非凡、五顏六色。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 1：開學了",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "假設：……的話",
+        "example_sentence": "如果你有空的話，我們一起去吃飯。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "數量未達：不到",
+        "example_sentence": "這座小鎮人口不到一萬人。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "險些：差一點(就)……",
+        "example_sentence": "我今天早上差一點就遲到了。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "推測憂慮：恐怕……",
+        "example_sentence": "今天的晚會我恐怕不能參加。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "費盡心思：好不容易",
+        "example_sentence": "我好不容易才買到這張演唱會門票。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "立時發生：說……就……",
+        "example_sentence": "這裡的天氣說變就變。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "條件總括：不管……都……",
+        "example_sentence": "不管天氣好壞，他每天都去跑步。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 2：八折起",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "概括：一般來說",
+        "example_sentence": "一般來說，這裡夏天的氣溫很高。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "泛指動詞：弄",
+        "example_sentence": "我不小心把衣服弄髒了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "補充理由：再說",
+        "example_sentence": "今天太晚了，再說我也很累，明天再去吧。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "轉化結果：V+成",
+        "example_sentence": "請把這篇英文文章翻譯成中文。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "出乎意料：並",
+        "example_sentence": "這件事並不像你想的那麼簡單。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "強調特別：尤其是",
+        "example_sentence": "他喜歡各種運動，尤其是足球。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "讓步無奈：只好",
+        "example_sentence": "公車已經開走了，我們只好坐計程車。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 3：外套帶了沒有?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "影響：受到……的影響",
+        "example_sentence": "台灣飲食受到多元文化的影響。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "慶幸：幸虧……",
+        "example_sentence": "幸虧你提醒我，不然我就忘了帶鑰匙。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "評估認可：算是……",
+        "example_sentence": "這家餐廳的消費算是相當合理的。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "強調屬實：是……",
+        "example_sentence": "這道菜的味道是不錯，就是有點貴。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "推想合情：難怪",
+        "example_sentence": "他每天練習三個小時，難怪中文說得這麼好。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "後置加強詞：死了",
+        "example_sentence": "今天工作了一天，真是累死了。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "幾乎",
+        "example_sentence": "他高興得幾乎要跳起來了。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "程度估計：多少",
+        "example_sentence": "這件事他多少知道一些情況。"
+      },
+      {
+        "item_id": "9",
+        "grammar_name": "極限條件：再……也……",
+        "example_sentence": "這道題再難，我也要把它解出來。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 4：我愛台灣的人情味",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "遞進：不但……還……",
+        "example_sentence": "他不但會講國語，還會說台語。"
+      },
+      {
+        "item_id": "2A",
+        "grammar_name": "動詞比較：說",
+        "example_sentence": "請你說說看你的想法。"
+      },
+      {
+        "item_id": "2B",
+        "grammar_name": "動詞比較：談",
+        "example_sentence": "我們來談談未來的合作計劃。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "對比重申：不是……而是……",
+        "example_sentence": "這不是個人的問題，而是團隊的問題。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "從來 + 否定",
+        "example_sentence": "他從來不喝咖啡。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "動詞「上」的多種用法",
+        "example_sentence": "他考上了第一志願的大學。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "強烈必要：非……不可",
+        "example_sentence": "這場會議非常重要，你非參加不可。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "立場角度：對……來說",
+        "example_sentence": "對我來說，健康是最重要的。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "注重：對……講究",
+        "example_sentence": "他對飲食品質非常講究。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 5：現在流行什麼?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "動詞補語：V+滿",
+        "example_sentence": "牆上貼滿了美麗的照片。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "詢問原委：怎麼(一)回事",
+        "example_sentence": "這裡發生了什麼事？這是怎麼一回事？"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "動詞小品詞：掉",
+        "example_sentence": "請把這張舊報紙扔掉。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "不及比較：不如",
+        "example_sentence": "坐公車不如坐捷運方便。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "緊急條件：再不……就……了",
+        "example_sentence": "我們再不出門就要遲到了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "出乎意料：居然",
+        "example_sentence": "真沒想到，他居然考了第一名。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "讓步推論：既然……(就)……",
+        "example_sentence": "既然你累了，就早點休息吧。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "持續動作：V+個不停",
+        "example_sentence": "外面的大雨下個不停。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 6：到鄉下住一晚!",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "強調原因：因為……才……",
+        "example_sentence": "因為有你的幫助，我才能完成這項工作。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "抱怨遞進：S1……不說，S2也……",
+        "example_sentence": "這裡交通不便不說，房租也很貴。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "補充原因：再加上",
+        "example_sentence": "今天天氣很冷，再加上下雨，街上幾乎沒有人。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "例外排除：什麼都……就是……",
+        "example_sentence": "他什麼食物都吃，就是不吃辣。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "抉擇：寧可……也要……",
+        "example_sentence": "他寧可少睡覺，也要把報告寫完。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "舉例說明：像……的+名詞",
+        "example_sentence": "像台南這樣的歷史古城有很多景點。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "雙重考量：一方面……一方面……",
+        "example_sentence": "他打工一方面是想賺錢，一方面想累積經驗。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "伴隨發展：隨著S1……，S2也……",
+        "example_sentence": "隨著科技的發展，人們的生活越來越便利。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 7：我最親的「家人」",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "任意魯莽：亂 + V",
+        "example_sentence": "藥可不能亂吃，要聽醫生的指示。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "各自獨立：各做各的",
+        "example_sentence": "下課後，大家各做各的事情。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "假設讓步：就算……也……",
+        "example_sentence": "就算明天不下雨，我也不想去郊遊。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "原因引介：因為NP, S",
+        "example_sentence": "因為這場大雨，球賽延期了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "列舉理由：一來……二來……",
+        "example_sentence": "這間房子一來離公司近，二來房租便宜。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "反複動作：V來V去",
+        "example_sentence": "他在房間裡走來走去，好像有心事。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "中止狀態：不再……了",
+        "example_sentence": "經過這次教訓，他不再遲到了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 8：我想做自己",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "二擇一/列舉：不是……就是……",
+        "example_sentence": "週末他不是在圖書館看書，就是在家打電玩。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "放棄/算了",
+        "example_sentence": "既然你不喜歡，那就算了吧。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "結果連帶：這樣一來",
+        "example_sentence": "大家把工作分配好，這樣一來效率就提高了。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "早已：早就……了",
+        "example_sentence": "這件事我早就知道了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "起點：從……起",
+        "example_sentence": "從下個月起，公司調整上班時間。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "轉折：卻",
+        "example_sentence": "他努力了很久，結果卻令人失望。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "因果關聯：因為……而……",
+        "example_sentence": "他因為努力工作而獲得了升遷。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "歷程：經過",
+        "example_sentence": "經過多次討論，我們終於達成了共識。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 9：網購時代",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "依靠/憑藉：靠",
+        "example_sentence": "出門在外要靠朋友互相幫忙。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "並重遞進：既……又……",
+        "example_sentence": "這家店的餐點既好吃又便宜。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "範圍限制：……以內",
+        "example_sentence": "請在三天以內回覆信件。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "組成/構成",
+        "example_sentence": "這座城市由多個不同的文化社區組成。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "範疇：(在)NP上",
+        "example_sentence": "他在學習中文上花了許多心血。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "帶來：給……帶來",
+        "example_sentence": "這項新技術給生活帶來了很大的便利。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "最終結果：結果",
+        "example_sentence": "他試了很多次，結果終於成功了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 10：我住院了",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "引出新話題：至於……",
+        "example_sentence": "這件事我同意，至於細節我們明天再討論。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "視情況：看",
+        "example_sentence": "去不去郊遊要看明天的天氣。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "一貫態度：一向",
+        "example_sentence": "他一向對人很有禮貌。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "舉例：拿……來說",
+        "example_sentence": "台灣的夜市很有名，拿士林夜市來說，每天都有很多觀光客。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "被動受動：受",
+        "example_sentence": "這部電影受到了廣大觀眾的喜愛。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "衝動頻發：動不動就……",
+        "example_sentence": "他脾氣不好，動不動就發火。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 11：台灣故事",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "究竟詰問：到底",
+        "example_sentence": "你到底去不去參加聚會？"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "極端遞進：甚至",
+        "example_sentence": "他太忙了，甚至連午飯都沒時間吃。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "推論情況：這麼說",
+        "example_sentence": "這麼說，你明天不打算來了？"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "關聯修飾：跟B有關的A",
+        "example_sentence": "這是一本跟台灣歷史有關的書。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "無奈被迫：不得不",
+        "example_sentence": "因為下大雨，我們不得不取消戶外活動。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "連接詞：以及",
+        "example_sentence": "這間圖書館提供書籍、雜誌以及數位資源。"
+      }
+    ]
+  },
+  {
+    "book": "Book 3",
+    "lesson": "課次 12：我要去投票",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "不過限定：只不過……(而已)",
+        "example_sentence": "我只不過是開個玩笑而已，你別生氣。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "引介執行者：由",
+        "example_sentence": "這次的活動由我們班來負責籌備。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "反詰語氣：難道……",
+        "example_sentence": "這件事這麼明顯，難道你不知道嗎？"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "達到上限：滿",
+        "example_sentence": "他今年滿十八歲了，可以參加投票。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "受益標記：為",
+        "example_sentence": "我們為大家準備了豐盛的餐點。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "範疇領域：(在)……方面",
+        "example_sentence": "他在語言學習方面非常有天賦。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 1：十七歲還是二十五歲?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "抉擇：與其A……不如B……",
+        "example_sentence": "與其在家看電視，不如出門運動健身。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "相反轉折：就",
+        "example_sentence": "大家都不想去，他偏就想去。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "「就」的綜合用法",
+        "example_sentence": "他一下課就回家了，這就是他的習慣。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "遞進極端：別說A，就是B也……",
+        "example_sentence": "這道題太難了，別說小孩，就是大人也解不出來。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "極端誇飾：簡直",
+        "example_sentence": "這裡的景色美麗得簡直像一幅畫。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "程度限制：不至於",
+        "example_sentence": "他只是忘記了時間，不至於不來。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "經常性傾向：往往",
+        "example_sentence": "遇到困難時，積極的人往往能找到解決辦法。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "娛樂取向：V著玩",
+        "example_sentence": "這只是我寫著玩的小故事，別太認真。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 2：眼睛、耳朵的饗宴",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "動詞補語：成",
+        "example_sentence": "他經過多年的努力，終於變成了著名的科學家。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "假設防範：萬一",
+        "example_sentence": "出門記得帶傘，萬一下雨就不好了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "誤以為：以為",
+        "example_sentence": "我以為今天會下雨，結果太陽很大。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "語氣加強：可",
+        "example_sentence": "這座古蹟可有上百年的歷史了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "預防不妥：免得",
+        "example_sentence": "請先把地址寫下來，免得等一下忘了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "過去經歷：曾經",
+        "example_sentence": "他曾經在台北工作過三年。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "列舉標記：等",
+        "example_sentence": "這家超市賣蘋果、香蕉、葡萄等水果。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "所字結構：所 + 動詞",
+        "example_sentence": "這是我所知道的全部情況。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 3：雲端科技",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "反問必要：何必",
+        "example_sentence": "這點小事何必生氣呢？"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "未必：不見得",
+        "example_sentence": "名牌商品品質不見得都很好。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "顯而易見：嘛",
+        "example_sentence": "這本來就是你的責任嘛，何必推卸？"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "動詞小品詞：慣",
+        "example_sentence": "他已經住習慣這裡的生活環境了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "能力補語：動",
+        "example_sentence": "這箱書太重了，我一個人搬不動。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "不知不覺：無形中",
+        "example_sentence": "閱讀豐富的書籍，無形中提升了他的寫作能力。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "補充資訊：此外",
+        "example_sentence": "這家飯店環境舒適，此外交通也十分便利。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "總結：總而言之",
+        "example_sentence": "總而言之，我們要多注意身體健康。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 4：床該擺哪裡?",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "終於/大致：總算",
+        "example_sentence": "經歷了許多困難，我們總算完成了這個專案。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "無非：還不就是",
+        "example_sentence": "他每天這麼辛苦，還不就是為了讓家人過好日子。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "強烈否定：才",
+        "example_sentence": "我才不相信這種毫無根據的謠言呢！"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "「才」的綜合用法",
+        "example_sentence": "他三十歲才大學畢業，現在才明白學習的重要性。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "定義：所謂(的)A是指B",
+        "example_sentence": "所謂的永續發展，是指滿足當代需求又不損及後代權益。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "一口氣",
+        "example_sentence": "他一口氣跑完了十公里。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "單就：光就……",
+        "example_sentence": "光就價格而言，這產品確實很有競爭力。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "不滿評價：都",
+        "example_sentence": "都幾點了，你怎麼還不睡覺？"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 5：有夢最美",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "反詰語氣：哪裡",
+        "example_sentence": "事情哪裡有你想的那麼容易？"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "歸根究底：畢竟",
+        "example_sentence": "他畢竟還是個孩子，需要大家的包容。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "表確認：的確",
+        "example_sentence": "這部電影的劇情確實非常吸引人，的確值得一看。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "轉折思考：話說回來",
+        "example_sentence": "這方案成本很高，但話說回來，品質確實最好。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "因果結構：NP之所以S2是因為S1",
+        "example_sentence": "這座城市之所以吸引觀光客，是因為它有濃厚的文化底蘊。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "徹底否定：根本",
+        "example_sentence": "這件事我根本不知道，怎麼能怪我？"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "遞進否定：更別說……了",
+        "example_sentence": "這台電腦連基本軟體都跑不動，更別說玩大型遊戲了。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "迫切渴望：恨不得",
+        "example_sentence": "聽到家人的消息，他恨不得立刻飛回家。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 6：天搖地動",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "驚訝/疑問：怎麼這麼",
+        "example_sentence": "今天街上怎麼這麼熱鬧？"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "程度加強：多 + Adj",
+        "example_sentence": "這風景多漂亮啊！"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "「多」的綜合功能",
+        "example_sentence": "你在這裡住了多長時間？這衣服多貴啊！"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "徒勞：白",
+        "example_sentence": "要是今天沒開門，我們不就白跑了一趟。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "一貫：總是",
+        "example_sentence": "無論遇到什麼困難，他總是保持樂觀。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "「下來」的多重意涵",
+        "example_sentence": "請把這段話記下來。/ 太陽漸漸西沉，天色暗了下來。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "時間點：當……的時候",
+        "example_sentence": "當地震發生的時候，請保持冷靜。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "相反轉折：反而",
+        "example_sentence": "吃了藥之後，他的病情反而更嚴重了。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 7：大學生的事",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "補充/仍舊：還",
+        "example_sentence": "時間還早，我們再坐一會兒吧。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "交替發生：一下……一下……",
+        "example_sentence": "春天的天氣一下冷、一下熱。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "分數表示：A分之B",
+        "example_sentence": "這家公司三分之二的員工都是年輕人。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "連續不間斷：一連",
+        "example_sentence": "他一連幾天都在加班，累壞了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "盡情：V個夠",
+        "example_sentence": "難得放假，我要好好玩個夠。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "有利於：有助於",
+        "example_sentence": "適度運動有助於減輕生活壓力。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "承接結果：於是……",
+        "example_sentence": "大家意見一致，於是決定明天出發。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "對象方向：向",
+        "example_sentence": "有問題可以向老師請教。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 8：他們的選擇",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "無論如何：反正",
+        "example_sentence": "不管你信不信，反正這就是事實。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "不僅：不只",
+        "example_sentence": "這家餐廳不只食物美味，服務也很親切。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "難以避免：難免",
+        "example_sentence": "剛開始學新事物，難免會犯錯。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "轉折認同：倒是",
+        "example_sentence": "這件衣服款式倒是挺好看的，就是價格貴了點。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "此刻情況：這下子",
+        "example_sentence": "他不小心把鑰匙鎖在門裡，這下子麻煩了。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "動詞補語：來",
+        "example_sentence": "經過這幾年的努力，他終於熬過來了。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "況且遞進：何況",
+        "example_sentence": "連大人都搬不動這箱子，何況是小孩子？"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "反之條件：否則",
+        "example_sentence": "請儘快交報告，否則會影響成績。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 9：再談台灣故事",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "視為：把A當做B",
+        "example_sentence": "他把顧客當做自己的家人一樣對待。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "條件背景：在……下",
+        "example_sentence": "在大家的共同努力下，任務順利完成了。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "「該」的多種功能",
+        "example_sentence": "你該去休息了。/ 這該怎麼辦才好？"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "時間起點：自從……以後",
+        "example_sentence": "自從畢業以後，我們很久沒見面了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "「幾」的綜合用法",
+        "example_sentence": "這裡有幾本書。/ 他今年幾歲了？"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "情不自禁：不禁",
+        "example_sentence": "聽到這個感人的故事，大家不禁流下了眼淚。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "依然：仍然",
+        "example_sentence": "雖然遇到了很多挫折，他仍然沒有放棄夢想。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "究竟詰問：究竟",
+        "example_sentence": "這件事的真相究竟是什麼？"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 10：應徵",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "「著」的綜合功能",
+        "example_sentence": "他看著電視，門開著。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "「中」的多重意涵",
+        "example_sentence": "在學習中發現樂趣；會議進行中。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "似乎",
+        "example_sentence": "天色變暗了，似乎快要下雨了。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "文言介詞：以",
+        "example_sentence": "我們應當以誠相待。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "資質性向：是……的料",
+        "example_sentence": "他溝通能力很強，真是做業務的料。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "「下去」的綜合用法",
+        "example_sentence": "請你繼續說下去；日子總要過下去。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "起點：自",
+        "example_sentence": "這家店自古以來就享譽盛名。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 11：文化、種族的大熔爐",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "事與願違：偏偏",
+        "example_sentence": "我今天急著出門，偏偏公車遲遲不來。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "依據：照",
+        "example_sentence": "請照著說明書來安裝這台機器。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "罕見可貴：難得",
+        "example_sentence": "今天難得大晴天，我們出去走走吧。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "業餘/餘暇：在……之餘",
+        "example_sentence": "他在工作之餘，喜歡閱讀與寫作。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "難以",
+        "example_sentence": "這場壯觀的演出令人難以忘懷。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "漸漸",
+        "example_sentence": "春天到了，天氣漸漸變暖和了。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "推斷顯現：可見",
+        "example_sentence": "他準備得非常充分，可見他對這次面試很重視。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "對象立場：對於……而言",
+        "example_sentence": "對於創作者而言，靈感是非常寶貴的。"
+      }
+    ]
+  },
+  {
+    "book": "Book 4",
+    "lesson": "課次 12：期待美好的未來",
+    "grammar_points": [
+      {
+        "item_id": "1",
+        "grammar_name": "不在乎：無所謂",
+        "example_sentence": "吃什麼我都無所謂，隨便你選。"
+      },
+      {
+        "item_id": "2",
+        "grammar_name": "難以預料：誰知道",
+        "example_sentence": "剛才還晴空萬里，誰知道突然下起大雨。"
+      },
+      {
+        "item_id": "3",
+        "grammar_name": "範圍廣泛：小自……大至……",
+        "example_sentence": "小自個人衛生，大至國家環保，人人都有責任。"
+      },
+      {
+        "item_id": "4",
+        "grammar_name": "意料之外：竟然",
+        "example_sentence": "這道難題他竟然一下子就解答出來了。"
+      },
+      {
+        "item_id": "5",
+        "grammar_name": "按常理：照理說",
+        "example_sentence": "照理說，他現在應該已經到了才對。"
+      },
+      {
+        "item_id": "6",
+        "grammar_name": "以A為B",
+        "example_sentence": "我們應當以誠信為本。"
+      },
+      {
+        "item_id": "7",
+        "grammar_name": "條件總括：無論……都……",
+        "example_sentence": "無論遇到什麼困難，我們都要勇往直前。"
+      },
+      {
+        "item_id": "8",
+        "grammar_name": "顯然違背：明明",
+        "example_sentence": "這件事明明是他做的，他卻不敢承認。"
+      },
+      {
+        "item_id": "9",
+        "grammar_name": "致使：使得",
+        "example_sentence": "突如其來的大雨使得這場戶外球賽被迫暫停。"
+      }
+    ]
+  }
+]

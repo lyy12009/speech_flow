@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>當代語法 SST 題目產生器 (GIFT 匯出)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333; }
+    .container { max-width: 900px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    h1 { font-size: 22px; border-bottom: 2px solid #3b82f6; padding-bottom: 10px; margin-top: 0; color: #1e3a8a; }
+    .form-group { margin-bottom: 18px; }
+    label { display: block; font-weight: bold; margin-bottom: 6px; font-size: 14px; }
+    select, input[type="text"], input[type="date"] { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; box-sizing: border-box; }
+    select:focus, input:focus { border-color: #3b82f6; outline: none; }
+    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+    .card-title { font-weight: bold; color: #2563eb; margin-bottom: 10px; display: flex; justify-content: space-between; font-size: 15px; }
+    .tag { font-size: 12px; background: #dbeafe; color: #1e40af; padding: 2px 8px; border-radius: 4px; }
+    .hint { font-size: 12px; color: #64748b; margin-top: 4px; }
+    .btn-group { display: flex; gap: 12px; margin-top: 24px; }
+    button { flex: 1; padding: 12px; font-size: 15px; font-weight: bold; border: none; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-success { background: #10b981; color: #fff; }
+    .btn-success:hover { background: #059669; }
+    textarea { width: 100%; height: 200px; font-family: monospace; font-size: 13px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; margin-top: 15px; }
+    .status-badge { font-size: 13px; color: #059669; font-weight: bold; margin-bottom: 15px; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>📚 當代語法 SST 題目編輯與 GIFT 匯出器</h1>
+  <div id="loadStatus" class="status-badge">🔄 正在讀取語法點資料庫...</div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+    <div class="form-group">
+      <label>1. 選擇冊數與課次</label>
+      <select id="lessonSelect" onchange="onLessonChange()" disabled></select>
+    </div>
+    <div class="form-group">
+      <label>2. 選擇語法點</label>
+      <select id="grammarSelect" onchange="onGrammarChange()" disabled></select>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+    <div class="form-group">
+      <label>3. 選擇發布日期（自動生成戳記）</label>
+      <input type="date" id="quizDate" onchange="updateDateStamp()">
+    </div>
+    <div class="form-group">
+      <label>日期戳記預覽（Date Stamp）</label>
+      <input type="text" id="dateStamp" placeholder="YYYYMMDD">
+    </div>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
+
+  <!-- 造句 1：課本形 (Day 1) -->
+  <div class="card">
+    <div class="card-title">
+      <span>句型 1：課本形（安排在 Day 1 練習）</span>
+      <span class="tag">原句參照</span>
+    </div>
+    <div class="form-group">
+      <label>完整句子（含標點）</label>
+      <input type="text" id="sent1_full">
+    </div>
+    <div class="form-group">
+      <label>三段拆分（請用斜線 <code>/</code> 或空格隔開三段）</label>
+      <input type="text" id="sent1_chunks" placeholder="例如：坐公車 / 你還是坐公車吧 / 一點也不麻煩">
+      <div class="hint">提示：每段建議 2～4 字，不要包含標點符號。</div>
+    </div>
+  </div>
+
+  <!-- 造句 2：變形句 (Day 2) -->
+  <div class="card">
+    <div class="card-title">
+      <span>句型 2：變形句（安排在 Day 2 練習）</span>
+      <span class="tag">詞彙替換</span>
+    </div>
+    <div class="form-group">
+      <label>完整句子（含標點）</label>
+      <input type="text" id="sent2_full" placeholder="請輸入替換詞彙後的變形完整句">
+    </div>
+    <div class="form-group">
+      <label>三段拆分（用斜線 <code>/</code> 隔開）</label>
+      <input type="text" id="sent2_chunks" placeholder="段落1 / 段落2 / 段落3">
+    </div>
+  </div>
+
+  <!-- 造句 3：擴充形 (Day 3) -->
+  <div class="card">
+    <div class="card-title">
+      <span>句型 3：擴充形（安排在 Day 3 練習）</span>
+      <span class="tag">情境擴展</span>
+    </div>
+    <div class="form-group">
+      <label>完整句子（含標點）</label>
+      <input type="text" id="sent3_full" placeholder="請輸入增加修飾語的情境長句">
+    </div>
+    <div class="form-group">
+      <label>三段拆分（用斜線 <code>/</code> 隔開）</label>
+      <input type="text" id="sent3_chunks" placeholder="段落1 / 段落2 / 段落3">
+    </div>
+  </div>
+
+  <div class="btn-group">
+    <button class="btn-primary" onclick="generateGIFT()">轉換預覽 GIFT 格式</button>
+    <button class="btn-success" onclick="downloadGIFT()">下載 .gift 檔案 (可直接匯入 Moodle)</button>
+  </div>
+
+  <textarea id="output" placeholder="生成的 Moodle GIFT 代碼會顯示在這裡..."></textarea>
+</div>
+
+<script>
+let grammarData = [];
+
+window.onload = async function() {
+  const today = new Date();
+  const y = today.getFullYear();
+  const m = String(today.getMonth() + 1).padStart(2, '0');
+  const d = String(today.getDate()).padStart(2, '0');
+  
+  document.getElementById('quizDate').value = `${y}-${m}-${d}`;
+  updateDateStamp();
+
+  try {
+    const response = await fetch('./當代語法點b1-b4.json');
+    if (!response.ok) {
+      throw new Error(`HTTP 錯誤，狀態碼：${response.status}`);
+    }
+    grammarData = await response.json();
+    
+    document.getElementById('loadStatus').textContent = `✓ 成功載入！共 ${grammarData.length} 課語法資料`;
+    
+    const lessonSelect = document.getElementById('lessonSelect');
+    const grammarSelect = document.getElementById('grammarSelect');
+    
+    lessonSelect.innerHTML = '';
+    grammarSelect.innerHTML = '';
+    lessonSelect.disabled = false;
+    grammarSelect.disabled = false;
+
+    grammarData.forEach((item, idx) => {
+      const opt = document.createElement('option');
+      opt.value = idx;
+      opt.textContent = `${item.book} - ${item.lesson}`;
+      lessonSelect.appendChild(opt);
+    });
+
+    onLessonChange();
+  } catch (error) {
+    console.error('JSON 載入失敗：', error);
+    document.getElementById('loadStatus').style.color = '#dc2626';
+    document.getElementById('loadStatus').textContent = '❌ 無法載入語法點 JSON，請確認「當代語法點b1-b4.json」與 index.html 位於同一 GitHub 目錄下。';
+  }
+};
+
+function updateDateStamp() {
+  const dateVal = document.getElementById('quizDate').value;
+  if (dateVal) {
+    document.getElementById('dateStamp').value = dateVal.replace(/-/g, '');
+  }
+}
+
+function onLessonChange() {
+  const lessonIdx = document.getElementById('lessonSelect').value;
+  const grammarSelect = document.getElementById('grammarSelect');
+  grammarSelect.innerHTML = '';
+  
+  if (!grammarData[lessonIdx]) return;
+
+  grammarData[lessonIdx].grammar_points.forEach((g, idx) => {
+    const opt = document.createElement('option');
+    opt.value = idx;
+    opt.textContent = `[${g.item_id}] ${g.grammar_name}`;
+    grammarSelect.appendChild(opt);
+  });
+  onGrammarChange();
+}
+
+function onGrammarChange() {
+  const lessonIdx = document.getElementById('lessonSelect').value;
+  const grammarIdx = document.getElementById('grammarSelect').value;
+  if (!grammarData[lessonIdx] || !grammarData[lessonIdx].grammar_points[grammarIdx]) return;
+  
+  const g = grammarData[lessonIdx].grammar_points[grammarIdx];
+  
+  document.getElementById('sent1_full').value = g.example_sentence || '';
+  document.getElementById('sent1_chunks').value = '';
+  document.getElementById('sent2_full').value = '';
+  document.getElementById('sent2_chunks').value = '';
+  document.getElementById('sent3_full').value = '';
+  document.getElementById('sent3_chunks').value = '';
+}
+
+function formatSingleQuestion(qName, grammarName, fullSent, chunksStr) {
+  if (!fullSent || !chunksStr) return '';
+  
+  const chunks = chunksStr.split(/[\/\s]+/).filter(c => c.trim().length > 0);
+  let chunkListHtml = '';
+  chunks.forEach((c, idx) => {
+    chunkListHtml += `<li>段落 ${idx + 1}：<b>${c.trim()}</b></li>`;
+  });
+
+  const questionHtml = `[html]<p><strong>【練習目標】</strong>：語法點 —— ${grammarName}</p>` +
+    `<p style="color: #2b579a;"><strong>【階段一：分段 SST 語音輸入】</strong><br>` +
+    `<em>(請開啟手機語音輸入法，念出下列段落。每次辨識後直接按換行貼在下方，直到完全正確才換下一段)</em></p>` +
+    `<ul>${chunkListHtml}</ul>` +
+    `<p style="color: #c00000;"><strong>【階段二：整句疊加與錄音】</strong></p>` +
+    `<ul><li>完整句：<b>${fullSent.trim()}</b></li></ul>` +
+    `<p><em>1. 請用手機語音輸入完整句子並貼在下方文字框。<br>` +
+    `2. 文字完全正確後，請錄製整句清晰語音，並將音檔上傳至下方附件區。</em></p>`;
+
+  return `::${qName}::${questionHtml}{}\n\n`;
+}
+
+function buildGIFTContent() {
+  const lessonIdx = document.getElementById('lessonSelect').value;
+  const grammarIdx = document.getElementById('grammarSelect').value;
+  if (!grammarData[lessonIdx] || !grammarData[lessonIdx].grammar_points[grammarIdx]) return '';
+
+  const item = grammarData[lessonIdx];
+  const g = item.grammar_points[grammarIdx];
+  const dateStamp = document.getElementById('dateStamp').value.trim() || '20260101';
+
+  const bookShort = item.book.replace('Book ', 'B0');
+  const lessonNumMatch = item.lesson.match(/課次\s*(\d+)/);
+  const lessonShort = lessonNumMatch ? 'L' + String(lessonNumMatch[1]).padStart(2, '0') : 'L01';
+  
+  const lessonCleanName = item.lesson.split('：')[0].replace(/\s+/g, '');
+  const catPath = `$CATEGORY: $course$/SST題庫/${bookShort}_${lessonCleanName}/${g.item_id}_${g.grammar_name}`;
+  
+  const baseCode = `${dateStamp}_${bookShort}_${lessonShort}_G${g.item_id}`;
+
+  let gift = `${catPath}\n\n`;
+  gift += formatSingleQuestion(`${baseCode}_D1_課本形`, g.grammar_name, document.getElementById('sent1_full').value, document.getElementById('sent1_chunks').value);
+  gift += formatSingleQuestion(`${baseCode}_D2_變形句`, g.grammar_name, document.getElementById('sent2_full').value, document.getElementById('sent2_chunks').value);
+  gift += formatSingleQuestion(`${baseCode}_D3_擴充句`, g.grammar_name, document.getElementById('sent3_full').value, document.getElementById('sent3_chunks').value);
+
+  return gift;
+}
+
+function generateGIFT() {
+  const content = buildGIFTContent();
+  document.getElementById('output').value = content;
+}
+
+function downloadGIFT() {
+  const content = buildGIFTContent();
+  if (!content.trim()) {
+    alert('請至少完成一個造句的完整句與分段拆分！');
+    return;
+  }
+  
+  const dateStamp = document.getElementById('dateStamp').value.trim() || 'export';
+  const lessonIdx = document.getElementById('lessonSelect').value;
+  const grammarIdx = document.getElementById('grammarSelect').value;
+  const g = grammarData[lessonIdx].grammar_points[grammarIdx];
+  
+  const fileName = `${dateStamp}_G${g.item_id}_SST.gift.txt`;
+  
+  const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = fileName;
+  a.click();
+}
+</script>
+</body>
+</html>
